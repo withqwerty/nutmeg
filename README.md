@@ -40,10 +40,10 @@ Works with Codex, Cursor, OpenCode, pi, Gemini CLI, Hermes and many other agents
 
 ```bash
 npx skills add withqwerty/nutmeg -g
-npx add-mcp football-docs@0.17.10 -g
+npx add-mcp football-docs@0.17.14 -g
 ```
 
-Each command asks which of your agents to set up. [add-mcp](https://github.com/neon-solutions/add-mcp) writes each agent's own MCP config file. To add football-docs by hand, use the command `npx -y football-docs@0.17.10` as a stdio MCP server. Without football-docs, nutmeg says it cannot check provider facts, and labels anything it answers from memory as unverified.
+Each command asks which of your agents to set up. [add-mcp](https://github.com/neon-solutions/add-mcp) writes each agent's own MCP config file. To add football-docs by hand, use the command `npx -y football-docs@0.17.14` as a stdio MCP server. Without football-docs, nutmeg says it cannot check provider facts, and labels anything it answers from memory as unverified.
 
 You can also paste this into your agent, and it does the steps for you:
 
@@ -93,7 +93,7 @@ Think Context7 for football data. Provider-specific facts, including identity
 surfaces and ID-scheme quirks, should come from this index rather than from
 Nutmeg's own prompts.
 
-The server is published as the [`football-docs`](https://www.npmjs.com/package/football-docs) npm package and starts automatically when nutmeg is loaded (via `npx -y football-docs@0.17.10`; nutmeg pins the version it was tested with). No local build step is required. It needs Node.js 22.13 or newer.
+The server is published as the [`football-docs`](https://www.npmjs.com/package/football-docs) npm package and starts automatically when nutmeg is loaded (via `npx -y football-docs@0.17.14`; nutmeg pins the version it was tested with). No local build step is required. It needs Node.js 22.13 or newer.
 
 ### Adding provider docs
 
