@@ -9,7 +9,7 @@ allowed-tools: ["Read", "Write", "Bash", "Glob", "Grep", "Agent", "AskUserQuesti
 
 Help the user get football data from any source into their local environment. This includes setting up credentials for providers that require them.
 
-**Licensed data stays licensed.** Load Opta, Wyscout or StatsBomb API data only from feeds or files the user has a licence for. Do not fetch Opta data through a third-party website (for example theanalyst.com, WhoScored or FotMob), its frontend keys or its embedded page data, and do not help anyone do so. If the user has no licence, say so and offer the open sources instead.
+**Licensed data stays licensed.** Load Opta, Wyscout or StatsBomb API data only from feeds or files the user has a licence for. Do not get licensed data any other way, and do not help anyone do so. If the user has no licence, say so and offer the open sources instead.
 
 ## Accuracy
 
