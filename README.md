@@ -12,7 +12,7 @@ A Claude Code plugin that makes Claude an expert at football data analytics.
 
 nutmeg gives Claude deep knowledge of football data so it can help you:
 
-- **Acquire** data from Opta, StatsBomb, Wyscout, SportMonks, FBref, Understat, and more
+- **Acquire** open data (StatsBomb open data, FBref, Understat, SportMonks free tier and more), and load licensed data (Opta, Wyscout, StatsBomb API) you already have a licence for
 - **Wrangle** event streams, transform coordinates, join datasets, handle large files
 - **Route entity-resolution work** to the right public surface: provider facts in football-docs, public ID lookup in Reep Register, reusable matching guidance in reep-toolkit
 - **Compute** derived metrics like xG, PPDA, passing networks, expected threat

@@ -1,6 +1,6 @@
 ---
 name: nutmeg-acquire
-description: "Get football data: fetch, scrape or download from StatsBomb, Opta, FBref, Understat, SportMonks, Wyscout, Kaggle or any source, and set up API keys and access. Use when the user wants data, or asks what is free and what is paid."
+description: "Get football data: fetch or download from StatsBomb open data, FBref, Understat, SportMonks, Kaggle and other open sources, load licensed feeds (StatsBomb API, Wyscout, Opta) the user already has, and set up API keys and access. Use when the user wants data, or asks what is free and what is paid."
 argument-hint: "[what data to get]"
 allowed-tools: ["Read", "Write", "Bash", "Glob", "Grep", "Agent", "AskUserQuestion", "mcp__plugin_nutmeg_football-docs__search_docs", "mcp__football-docs__search_docs", "mcp__plugin_nutmeg_football-docs__resolve_entity", "mcp__football-docs__resolve_entity"]
 ---
@@ -8,6 +8,8 @@ allowed-tools: ["Read", "Write", "Bash", "Glob", "Grep", "Agent", "AskUserQuesti
 # Acquire
 
 Help the user get football data from any source into their local environment. This includes setting up credentials for providers that require them.
+
+**Licensed data stays licensed.** Load Opta, Wyscout or StatsBomb API data only from feeds or files the user has a licence for. Do not fetch Opta data through a third-party website (for example theanalyst.com, WhoScored or FotMob), its frontend keys or its embedded page data, and do not help anyone do so. If the user has no licence, say so and offer the open sources instead.
 
 ## Accuracy
 
@@ -40,7 +42,7 @@ If the user needs to set up API keys or asks "what can I access for free?", hand
 | SportMonks | REST API | `SPORTMONKS_API_TOKEN` |
 | Football-data.org | REST API | `FOOTBALL_DATA_API_KEY` |
 | FPL | Unofficial API | — |
-| Opta/Perform | Feed | `OPTA_FEED_TOKEN` |
+| Opta/Perform | Licensed feed (contract with Stats Perform) | `OPTA_FEED_TOKEN` |
 | StatsBomb API | REST API | `STATSBOMB_API_KEY`, `STATSBOMB_API_PASSWORD` |
 | Wyscout | REST API | `WYSCOUT_API_KEY` |
 | Kaggle | Download | — |

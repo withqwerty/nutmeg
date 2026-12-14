@@ -99,7 +99,7 @@ def fetch_with_retry(url, max_retries=3):
 | Source | Common issue | Fix |
 |--------|-------------|-----|
 | FBref | 429 rate limit | Slow down to the documented rate (look it up with `search_docs`) and cache pages |
-| WhoScored, Sofascore | 403 challenge (anti-bot) | Treat as a block, not a bug (see below) |
+| Sofascore | 403 challenge (anti-bot) | Treat as a block, not a bug (see below) |
 | Understat | JSON parse error | Response is JSONP, strip callback wrapper |
 | SportMonks | 401 | Token expired or plan limit hit |
 | StatsBomb open data | 404 | Match/competition not in open dataset |
